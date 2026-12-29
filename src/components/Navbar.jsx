@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
 import useScrollSpy from '../hooks/useScrollSpy'
-import profileImg from '../assets/images/profile.jpeg'
+import Avatar from './Avatar'
 
 const NAV_LINKS = [
   { id: 'about', label: 'À propos' },
@@ -26,7 +26,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const onResize = () => {
-      if (window.innerWidth >= 768) setMenuOpen(false)
+      if (window.innerWidth >= 1280) setMenuOpen(false)
     }
     window.addEventListener('resize', onResize)
     return () => window.removeEventListener('resize', onResize)
@@ -66,16 +66,7 @@ export default function Navbar() {
             onClick={() => scrollTo('hero')}
             className="flex items-center gap-3 hover:opacity-80 transition-opacity"
           >
-            <img
-              src={profileImg}
-              alt="Maurice MONEMOU"
-              className="w-15 h-15 rounded-full object-cover"
-              style={{
-                border: '2px solid rgba(96,165,250,0.3)',
-                boxShadow: '0 0 10px rgba(96,165,250,0.15)',
-                objectPosition: 'center 35%',
-              }}
-            />
+            <Avatar className="w-15 h-15" initialsSize={20} objectPosition="center 35%" />
             <div className="flex flex-col leading-none">
               <span className="text-[#f8fafc] font-bold text-xl tracking-tight">
                 Maurice<span className="text-[#60a5fa]">.</span>
@@ -89,7 +80,7 @@ export default function Navbar() {
             </div>
           </button>
 
-          <div className="hidden md:flex items-center gap-1">
+          <div className="hidden xl:flex items-center gap-1">
             {NAV_LINKS.map((link) => (
               <button
                 key={link.id}
@@ -124,7 +115,7 @@ export default function Navbar() {
 
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className="md:hidden p-2 text-[#f8fafc]"
+            className="xl:hidden p-2 text-[#f8fafc]"
             aria-label={menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
           >
             {menuOpen ? <X size={22} /> : <Menu size={22} />}
@@ -140,7 +131,7 @@ export default function Navbar() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="md:hidden"
+              className="xl:hidden"
               style={{
                 position: 'fixed',
                 top: 64,
@@ -157,7 +148,7 @@ export default function Navbar() {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: '100%' }}
               transition={{ duration: 0.3, ease: 'easeOut' }}
-              className="md:hidden"
+              className="xl:hidden"
               style={{
                 position: 'fixed',
                 top: 64,

@@ -1,5 +1,5 @@
 import { Github, Linkedin, Mail, Heart, Phone } from 'lucide-react'
-import profileImg from '../assets/images/profile.jpeg'
+import Avatar from './Avatar'
 
 const WhatsAppIcon = ({ size = 18, style }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" style={style}>
@@ -72,16 +72,7 @@ export default function Footer() {
               className="flex items-center gap-3 mb-3"
               style={{ background: 'none', border: 'none', cursor: 'pointer', padding: 0 }}
             >
-              <img
-                src={profileImg}
-                alt="Maurice MONEMOU"
-                className="w-30 h-30 rounded-full object-cover"
-                style={{
-                  border: '2px solid rgba(96,165,250,0.3)',
-                  boxShadow: '0 0 10px rgba(96,165,250,0.15)',
-                  objectPosition: 'center 80%',
-                }}
-              />
+              <Avatar className="w-30 h-30" initialsSize={38} objectPosition="center 80%" />
               <span className="text-xl font-bold" style={{ color: '#f8fafc' }}>
                 Maurice<span style={{ color: '#60a5fa' }}>.</span>
               </span>

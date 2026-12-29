@@ -63,7 +63,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" aria-label="Section contact" className="py-24 px-6" ref={ref}>
+    <section id="contact" aria-label="Section contact" className="py-24 px-6 overflow-x-clip" ref={ref}>
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <motion.div
@@ -204,7 +204,7 @@ export default function Contact() {
               }}
             >
               <p className="text-xs font-semibold tracking-[2px] uppercase" style={{ color: '#60a5fa' }}>
-                Retrouver Moi Sur:
+                Retrouvez-moi sur :
               </p>
 
               {[
@@ -238,7 +238,7 @@ export default function Contact() {
                     <link.icon size={16} style={{ color: '#60a5fa' }} />
                   </div>
                   <span
-                    className="text-sm transition-colors"
+                    className="text-sm transition-colors min-w-0 break-words"
                     style={{ color: '#94a3b8' }}
                     onMouseEnter={(e) => e.target.style.color = '#60a5fa'}
                     onMouseLeave={(e) => e.target.style.color = '#94a3b8'}
@@ -273,7 +273,7 @@ export default function Contact() {
                   <Phone size={16} style={{ color: '#60a5fa' }} />
                 </div>
                 <span
-                  className="text-sm transition-colors"
+                  className="text-sm transition-colors min-w-0 break-words"
                   style={{ color: '#94a3b8' }}
                   onMouseEnter={(e) => e.target.style.color = '#60a5fa'}
                   onMouseLeave={(e) => e.target.style.color = '#94a3b8'}
@@ -292,7 +292,7 @@ export default function Contact() {
                   <WhatsAppIcon size={16} style={{ color: '#25d366' }} />
                 </div>
                 <span
-                  className="text-sm transition-colors"
+                  className="text-sm transition-colors min-w-0 break-words"
                   style={{ color: '#94a3b8' }}
                   onMouseEnter={(e) => e.target.style.color = '#25d366'}
                   onMouseLeave={(e) => e.target.style.color = '#94a3b8'}
