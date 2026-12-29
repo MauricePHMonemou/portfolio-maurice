@@ -1,16 +1,79 @@
-# React + Vite
+# Portfolio de Maurice MONEMOU
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mon portfolio personnel : parcours, compétences, projets et contact, sur une seule page.
 
-Currently, two official plugins are available:
+**Voir le site : [portfolio-maurice.vercel.app](https://portfolio-maurice.vercel.app)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[![Aperçu du portfolio de Maurice MONEMOU](public/og-image.png)](https://portfolio-maurice.vercel.app)
 
-## React Compiler
+## Fonctionnalités
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fiches de projets détaillées, avec un filtre par catégorie
+- CV en PDF généré dans le navigateur, téléchargeable en un clic
+- Formulaire de contact relié à EmailJS, avec un champ piège contre les robots
+- Fond animé en Canvas 2D
+- Affichage adapté au téléphone, à la tablette et à l'ordinateur
 
-## Expanding the ESLint configuration
+## Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Usage | Outils |
+|---|---|
+| Interface | React 19, Tailwind CSS 4 |
+| Animations | Framer Motion, Canvas 2D |
+| Icônes | Lucide |
+| CV en PDF | jsPDF |
+| Formulaire | EmailJS |
+| Compilation et qualité du code | Vite 7, ESLint 9 |
+| Hébergement | Vercel |
+
+## Lancer le projet
+
+Il faut Node.js 20.19 ou plus récent dans la version 20, ou Node.js 22.12 et plus.
+
+```bash
+git clone https://github.com/MauricePHMonemou/portfolio-maurice.git
+cd portfolio-maurice
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+Le site s'ouvre sur http://localhost:5173.
+
+Pour que le formulaire envoie des messages, renseignez dans `.env.local` les identifiants de votre compte [EmailJS](https://www.emailjs.com) :
+
+| Variable | Valeur |
+|---|---|
+| `VITE_EMAILJS_SERVICE` | Identifiant du service |
+| `VITE_EMAILJS_TEMPLATE` | Identifiant du modèle d'e-mail |
+| `VITE_EMAILJS_KEY` | Clé publique |
+
+Ces valeurs sont visibles dans le navigateur. N'y mettez jamais la clé privée EmailJS.
+
+## Commandes
+
+| Commande | Rôle |
+|---|---|
+| `npm run dev` | Démarrer le serveur de développement |
+| `npm run build` | Compiler le site dans `dist/` |
+| `npm run preview` | Afficher la version compilée en local |
+| `npm run lint` | Vérifier le code avec ESLint |
+
+## Organisation du code
+
+```text
+src/
+├── components/   Sections de la page, menu, avatar et fond animé
+├── data/         Contenu : projets, compétences, expériences, formation
+├── hooks/        Animations au défilement et section active du menu
+├── utils/        Génération du CV en PDF
+└── App.jsx       Assemblage de la page
+```
+
+Chaque mise à jour de la branche `main` est publiée automatiquement par Vercel.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/maurice-ph-mon%C3%A8mou-585b55289/)
+- [GitHub](https://github.com/MauricePHMonemou)
+- [Formulaire de contact](https://portfolio-maurice.vercel.app/#contact)
