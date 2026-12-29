@@ -4,7 +4,7 @@ const experience = [
     poste: 'Responsable IT',
     entreprise: 'Société EXCELSA',
     lieu: 'Casablanca',
-    periode: '2025 — Actuel',
+    periode: '10/2025 — 11/2026',
     missions: [
       'Pilotage du projet EXCELSA-RH (Laravel 12, PHP 8.2, Docker)',
       'Conception et développement full-stack en autonomie',
@@ -16,7 +16,7 @@ const experience = [
     poste: 'Conseiller Clientèle',
     entreprise: 'Ikanbi (compte Proximus)',
     lieu: 'Casablanca',
-    periode: '10/2024 — 2025',
+    periode: '10/2024 — 03/2025',
     missions: [
       'Réception d\'appels pour la société belge Proximus',
       'Gestion clientèle et résolution de problèmes techniques',

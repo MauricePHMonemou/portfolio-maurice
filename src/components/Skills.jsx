@@ -5,7 +5,7 @@ import { Code, Server, Database, Container, Cpu, Heart } from 'lucide-react'
 
 const categories = [
   { key: 'frontend', label: 'Frontend', icon: Code },
-  { key: 'backend', label: 'Backend (Laravel)', icon: Server },
+  { key: 'backend', label: 'Backend', icon: Server },
   { key: 'database', label: 'Base de données', icon: Database },
   { key: 'devops', label: 'DevOps / Infra', icon: Container },
   { key: 'telecom', label: 'Télécom / Embarqué', icon: Cpu },

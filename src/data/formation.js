@@ -1,11 +1,11 @@
 const formation = [
   {
     id: 0,
-    diplome: 'Licence Fondamentale Développement Informatique',
-    option: '1ère année',
-    etablissement: 'Faculté des Sciences — Université Hassan 2',
+    diplome: 'Licence Ingénierie Réseau et Cloud Computing (IRCC)',
+    option: 'Formation continue, cours le week-end',
+    etablissement: 'Faculté des Sciences, Université Hassan II',
     lieu: 'Casablanca, Maroc',
-    periode: '09/2025 — En cours',
+    periode: '10/2026 — En cours',
     enCours: true,
   },
   {
@@ -27,7 +27,7 @@ const formation = [
   {
     id: 3,
     diplome: 'Baccalauréat Sciences Mathématiques',
-    option: 'Mention Assez Bien',
+    option: 'Mention Assez Bien (bac libre)',
     etablissement: 'Lycée de Yomou',
     lieu: 'Guinée',
     periode: '10/2019 — 07/2020',

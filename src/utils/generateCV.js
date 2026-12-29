@@ -120,6 +120,13 @@ export default async function generateCV() {
       // Réinitialiser la couleur du texte
       doc.setTextColor(...gray)
 
+    } else if (type === 'web') {
+      // Globe
+      doc.setLineWidth(0.35)
+      doc.circle(cx, iy - sz * 0.4, sz * 1.15, 'S')
+      doc.ellipse(cx, iy - sz * 0.4, sz * 0.5, sz * 1.15, 'S')
+      doc.line(cx - sz * 1.15, iy - sz * 0.4, cx + sz * 1.15, iy - sz * 0.4)
+
     } else if (type === 'github') {
       // Cercle principal (tête)
       doc.circle(cx, iy - sz * 0.6, sz * 1.25, 'F')
@@ -183,14 +190,15 @@ export default async function generateCV() {
   }
 
   // Contact avec icône dessinée
-  function sideContact(value, iconType) {
+  function sideContact(value, iconType, url) {
     drawIcon(iconType, sideMargin, yL)
-    doc.setFontSize(10)
+    doc.setFontSize(9)
     doc.setFont('helvetica', 'normal')
     doc.setTextColor(...gray)
     const iconIndent = 6   // 6mm pour laisser la place à l'icône (4mm) + gap
     const lines = doc.splitTextToSize(value, contentW - iconIndent)
     doc.text(lines, sideMargin + iconIndent, yL)
+    if (url) doc.link(sideMargin, yL - 4, contentW, lines.length * LH10, { url })
     yL += lines.length * LH10 + 1
   }
 
@@ -303,7 +311,7 @@ export default async function generateCV() {
     doc.setTextColor(...gray)
     doc.text('Photo', sideW / 2, yL + photoH / 2, { align: 'center' })
   }
-  yL += photoH + 4
+  yL += photoH + 6
 
   // Nom
   doc.setFontSize(13)
@@ -325,9 +333,14 @@ export default async function generateCV() {
   sideSection('Contact')
   sideContact('Casablanca, Sidi Maarouf — Maroc', 'location')
   sideContact('+212 774 423 910', 'phone')
-  sideContact('Mauriceph1997monemou@gmail.com', 'email')
-  sideContact('linkedin.com/in/maurice-ph-monemou', 'linkedin')
-  sideContact('github.com/MauricePHMonemou', 'github')
+  sideContact('Mauriceph1997monemou@gmail.com', 'email', 'mailto:Mauriceph1997monemou@gmail.com')
+  sideContact('portfolio-maurice.vercel.app', 'web', 'https://portfolio-maurice.vercel.app')
+  sideContact(
+    'linkedin.com/in/\nmaurice-ph-monèmou-585b55289',
+    'linkedin',
+    'https://www.linkedin.com/in/maurice-ph-mon%C3%A8mou-585b55289/'
+  )
+  sideContact('github.com/MauricePHMonemou', 'github', 'https://github.com/MauricePHMonemou')
 
   // COMPÉTENCES TECHNIQUES
   sideSection('Compétences Techniques')
@@ -336,7 +349,8 @@ export default async function generateCV() {
   const skillsWeb = [
     'HTML5, CSS3, JS (ES6+)',
     'PHP 8.2, Laravel 12, Blade',
-    'React, Alpine.js 3, Tailwind CSS',
+    'React, Next.js, TypeScript',
+    'NestJS, Alpine.js 3, Tailwind CSS',
     'MySQL, SQL avancé, NoSQL',
     'Docker, Git/GitHub, Vite',
   ]
@@ -397,6 +411,11 @@ export default async function generateCV() {
   doc.text(subLines, mainX, yR)
   yR += subLines.length * LH11
 
+  doc.setFontSize(10)
+  doc.setTextColor(...gray)
+  doc.text('Disponible à temps plein et pour des missions en freelance', mainX, yR)
+  yR += 3
+
   doc.setDrawColor(...blue)
   doc.setLineWidth(0.6)
   doc.line(mainX, yR, W - 5, yR)
@@ -408,16 +427,16 @@ export default async function generateCV() {
   addExperience(
     'Responsable IT / Développeur Web (Freelance)',
     'Société EXCELSA — Casablanca, Maroc',
-    '2025 — Actuel',
+    '10/2025 — 11/2026',
     [
-      'Pilotage du projet EXCELSA-RH : plateforme RH sur mesure (Laravel 12, PHP 8.2, Tailwind CSS, Alpine.js, MySQL, Docker)',
-      "Gestion du système d'information et développement full-stack en autonomie complète",
+      'Conception et développement de la plateforme EXCELSA-RH',
+      "Gestion du système d'information de l'entreprise",
     ]
   )
   addExperience(
     'Conseiller Clientèle',
     'Ikanbi (compte Proximus) — Casablanca, Maroc',
-    '10/2024 — 08/2025',
+    '10/2024 — 03/2025',
     [
       "Réception d'appels pour la société belge de télécommunications Proximus",
     ]
@@ -439,14 +458,32 @@ export default async function generateCV() {
     ]
   )
 
+  // PROJETS (l'essentiel ; le détail est sur le portfolio)
+  mainSection('Projets')
+  const cvProjects = [
+    'EXCELSA-RH : gestion des ressources humaines (Laravel, MySQL)',
+    'MONEA MULTI SERVICES : ventes, stock, hôtels (Next.js, NestJS)',
+    "SAMI Tracker : suivi d'entraînement (Next.js, Supabase)",
+  ]
+  doc.setFontSize(10)
+  doc.setFont('helvetica', 'normal')
+  doc.setTextColor(...gray)
+  cvProjects.forEach((project) => {
+    doc.text('\u2022', mainX + 1.5, yR)
+    const lines = doc.splitTextToSize(project, mainW - 7)
+    doc.text(lines, mainX + 6, yR)
+    yR += lines.length * LH10
+  })
+  yR += 1
+
   // FORMATION
   mainSection('Formation')
 
   addFormation(
-    'Licence Fondamentale Développement Informatique',
-    '1ère année — En cours',
-    'Faculté des Sciences, Université Hassan 2 — Casablanca, Maroc',
-    '09/2025 — En cours'
+    'Licence Ingénierie Réseau et Cloud Computing (IRCC)',
+    'Formation continue, cours le week-end',
+    'Faculté des Sciences, Université Hassan II — Casablanca, Maroc',
+    '10/2026 — En cours'
   )
   addFormation(
     'DTS Développement Digital',
@@ -462,7 +499,7 @@ export default async function generateCV() {
   )
   addFormation(
     'Baccalauréat Sciences Mathématiques',
-    'Mention Assez Bien',
+    'Mention Assez Bien (bac libre)',
     'Lycée de Yomou — Guinée',
     '10/2019 — 07/2020'
   )
@@ -479,7 +516,7 @@ export default async function generateCV() {
   doc.setFont('helvetica', 'normal')
   doc.setTextColor(...gray)
   const intLines = doc.splitTextToSize(
-    "Scout Routier depuis 2009 | Collecte de fonds pour enfants migrants a Oujda (2023) | Membre de l'Union des Defenseurs de la Nature en Guinee | Passion pour la Science et la lecture | Activites associatives",
+    "Scout Routier depuis 2009 | Collecte de fonds pour enfants migrants à Oujda (2023) | Membre de l'Union des Défenseurs de la Nature en Guinée | Passion pour la Science et la lecture | Activités associatives",
     mainW
   )
   doc.text(intLines, mainX, yR)

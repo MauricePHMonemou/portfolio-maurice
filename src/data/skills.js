@@ -3,6 +3,8 @@ const skills = {
     { name: 'HTML5 / CSS3', level: 5 },
     { name: 'JavaScript (ES6+)', level: 4 },
     { name: 'React', level: 4 },
+    { name: 'Next.js', level: 3 },
+    { name: 'TypeScript', level: 3 },
     { name: 'Tailwind CSS 3', level: 5 },
     { name: 'Alpine.js 3', level: 4 },
   ],
@@ -10,6 +12,7 @@ const skills = {
     { name: 'PHP 8.2', level: 5 },
     { name: 'Laravel 12', level: 5 },
     { name: 'Blade', level: 4 },
+    { name: 'NestJS', level: 3 },
     { name: 'REST API', level: 4 },
   ],
   database: [

@@ -48,9 +48,9 @@ export default function About() {
             <p className="leading-relaxed" style={{ color: '#94a3b8', fontSize: 15 }}>
               Je suis Maurice MONEMOU, originaire de la République de Guinée, résidant actuellement à Casablanca.<br />
               Je suis un jeune venu de loin, doté d'une force pour braver les épreuves et d'une curiosité insatiable. 
-              Je suis conscient de mes défauts et mes imperfections, mais je m'appuie sur mes erreurs pour mieux me perfectionner.
+              Je suis conscient de mes défauts et de mes imperfections, mais je m'appuie sur mes erreurs pour mieux me perfectionner.
               Et ma devise le montre clairement:{' '}<span style={{ color: '#60a5fa', fontWeight: 800 }}>Travail • Constance • Amélioration</span>.<br />
-              Mon objectif est de consolider mes connaissances et d'aiguiser mon esprit pour mieux répondre aux défis technologiques de notre ère 
+              Mon objectif est de consolider mes connaissances, d'aiguiser mon esprit pour mieux répondre aux défis technologiques de notre ère 
               et d'apporter ma pierre à l'édifice pour rendre le monde meilleur. C'est avec cette volonté d'apprendre 
               et de me surpasser que j'ai découvert le domaine des NTIC, dont je ne peux plus me passer.
             </p>
@@ -68,22 +68,22 @@ export default function About() {
                   <p className="leading-relaxed" style={{ color: '#94a3b8', fontSize: 15 }}>
                     Tout commence dans mon pays, la Guinée. Entre mes 8 et 10 ans, je découvre pendant mes jeux que je peux bricoler 
                     de vieilles carcasses de radios, ou tout autre appareil contenant des fils et des composants électroniques. 
-                    Bien sûr, à l'époque, je ne sais pas exactement ce que c'est un composant électronique !<br /> Avec mes copains, ce qui 
-                    nous intéresse, ce sont les effets produits lorsqu'on assemble ces composants et ces fils, <br /> 
-                    Et qu'on fabrique des voiturettes et plein d'autres jeux, bref, tout ce qui nous passe par la tête tant que ça nous amuse, 
-                    et toutes ces choses me plaisent beaucoup et m'intrigues. <br />
-                    Comme je vous l'ai dit plus haut je suis de nature curieuse, prêt à tout pour comprendre ce 
+                    Bien sûr, à l'époque, je ne sais pas exactement ce qu'est un composant électronique !<br /> Avec mes copains, ce qui 
+                    nous intéresse, ce sont les effets produits lorsqu'on assemble ces composants et ces fils, 
+                    et qu'on fabrique des voiturettes et plein d'autres jeux, bref, tout ce qui nous passe par la tête tant que ça nous amuse, 
+                    et toutes ces choses me plaisent beaucoup et m'intriguent. <br />
+                    Comme je vous l'ai dit plus haut, je suis de nature curieuse et prêt à tout pour comprendre ce 
                     que mon cerveau n'arrive pas à interpréter. <br />
                     C'est à partir de ces jeux que je commence à poser des questions à mes grands frères, 
-                    à mes professeurs surtout lors des cours de physique, de chimie ou de mathématiques. <br />
+                    à mes professeurs, surtout lors des cours de physique, de chimie ou de mathématiques. <br />
                     Je découvre alors qu'il existe des métiers consacrés à ce qui n'était pour moi qu'un jeu. 
                     Je suis captivé : je veux tout de suite connaître les études qui permettent d'exercer ces professions. <br />
-                    Vous vous direz sûrement mais en quoi est-ce que tout cela sont lié au métier de développeur Web ou de l'IT ? <br />
+                    Vous vous direz sûrement : mais en quoi tout cela est-il lié au métier de développeur web ou à l'IT ? <br />
                     C'est simple : j'ai une formation atypique, forgée par la pratique et la curiosité. 
-                    Mon parcours et mon histoire sont celle d'un jeune enfant fasciné par la Technologie,
-                    et qui en a fait sa passion. Aujourd'hui je suis professionnel de la Tech, et je garde toujours les mêmes motivations 
+                    Mon parcours et mon histoire sont ceux d'un jeune enfant fasciné par la technologie,
+                    et qui en a fait sa passion. Aujourd'hui, je suis professionnel de la tech, et je garde toujours les mêmes motivations 
                     pour l'apprentissage et l'amélioration continue de mes compétences. <br />
-                    Et peut-être qu'un jour, nous aurons l'occasion pour que puisse vous raconter la suite de mon histoire !
+                    Et peut-être qu'un jour, j'aurai l'occasion de vous raconter la suite de mon histoire !
                   </p>
                   <p className="leading-relaxed" style={{ color: '#94a3b8', fontSize: 15 }}>
                     Alors voilà un peu qui je suis. C'est l'histoire d'un enfant devenu adulte 
@@ -118,22 +118,23 @@ export default function About() {
             </p>
 
             <p className="leading-relaxed" style={{ color: '#e2e8f0', fontSize: 15 }}>
-              J'interviens actuellement en tant que prestataire freelance chez{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>EXCELSA</span>{' '}
-              occupant la fonction de {' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>Responsable IT / Développeur web.</span> <br />
-              Mon quotidien, c'est un peu l'art de jongler entre plusieurs mondes : le matin je peux 
-              être en train de suivre un cours à la faculté des sciences de U.Hassan 2 de Casablanca{' '}
-              ou en train de résoudre un incident réseau et l'après-midi me retrouver à implémenter de nouvelles fonctionnalités et vice versa. <br />
-              Ce mélange entre être <span style={{ color: '#f8fafc', fontWeight: 600 }}>Responsable IT</span>, ou être{' '}
-              <span style={{ color: '#f8fafc', fontWeight: 600 }}>Développeur web</span> ou encore faire de la{' '}
+              Jusqu'en novembre 2026, j'étais prestataire freelance chez{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>EXCELSA</span>{' '}
+              où j'occupais la fonction de{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>Responsable IT / Développeur web.</span> <br />
+              Je suis aujourd'hui disponible à temps plein, à la recherche d'un emploi et ouvert aux missions en freelance. <br />
+              En parallèle, je prépare une licence en Ingénierie Réseau et Cloud Computing à la Faculté des Sciences de l'Université Hassan II de Casablanca, avec des cours le samedi et le dimanche. <br />
+              Mon quotidien chez EXCELSA, c'était un peu l'art de jongler entre plusieurs mondes : le matin, je pouvais
+              être en train de résoudre un incident réseau, et l'après-midi me retrouver à implémenter de nouvelles fonctionnalités, et vice versa. <br />
+              Être à la fois <span style={{ color: '#f8fafc', fontWeight: 600 }}>Responsable IT</span> et{' '}
+              <span style={{ color: '#f8fafc', fontWeight: 600 }}>Développeur web</span>, et faire aussi de la{' '}
               <span style={{ color: '#f8fafc', fontWeight: 600 }}>Maintenance</span>,
               n'est pas le fruit du hasard, c'est le reflet d'un parcours qui m'a exposé tant 
-              aux infrastructures systèmes qu'aux codes et à l'électronique et le Réseau.
+              aux infrastructures systèmes qu'au code, à l'électronique et au réseau.
             </p>
 
             <p className="leading-relaxed" style={{ color: '#94a3b8', fontSize: 15 }}>
-              Aujourd'hui, le projet phare que je dirige est le projet{' '}
+              Le projet phare que j'y ai dirigé est{' '}
               <span style={{ color: '#60a5fa', fontWeight: 600 }}>EXCELSA-RH</span>. <br /> C'est une plateforme
-              web sur mesure, conçu pour faciliter la gestion des ressources humaines de l'entreprise. <br /> Je conçois cette solution intégralement
+              web sur mesure, conçue pour faciliter la gestion des ressources humaines de l'entreprise. <br /> J'ai conçu cette solution intégralement
               en interne avec Laravel 12, PHP 8.2, Tailwind CSS, Alpine.js, MySQL et Docker.
             </p>
 
@@ -244,7 +245,7 @@ export default function About() {
                 </span>
               </div>
               <p className="text-sm" style={{ color: '#94a3b8' }}>
-                Une Plateforme web sur mesure, conçu pour faciliter la gestion des ressources humaines
+                Une plateforme web sur mesure, conçue pour faciliter la gestion des ressources humaines
               </p>
             </div>
           </div>
