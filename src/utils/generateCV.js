@@ -336,9 +336,9 @@ export default async function generateCV() {
   sideContact('Mauriceph1997monemou@gmail.com', 'email', 'mailto:Mauriceph1997monemou@gmail.com')
   sideContact('portfolio-maurice.vercel.app', 'web', 'https://portfolio-maurice.vercel.app')
   sideContact(
-    'linkedin.com/in/\nmaurice-ph-monèmou-585b55289',
+    'linkedin.com/in/\nmaurice-monemou-585b55289',
     'linkedin',
-    'https://www.linkedin.com/in/maurice-ph-mon%C3%A8mou-585b55289/'
+    'https://www.linkedin.com/in/maurice-monemou-585b55289/'
   )
   sideContact('github.com/MauricePHMonemou', 'github', 'https://github.com/MauricePHMonemou')
 

@@ -216,7 +216,7 @@ export default function Contact() {
                 {
                   icon: Linkedin,
                   label: 'LinkedIn',
-                  href: 'https://www.linkedin.com/in/maurice-ph-mon%C3%A8mou-585b55289/',
+                  href: 'https://www.linkedin.com/in/maurice-monemou-585b55289/',
                 },
                 {
                   icon: Github,

@@ -74,6 +74,6 @@ Chaque mise à jour de la branche `main` est publiée automatiquement par Vercel
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/maurice-ph-mon%C3%A8mou-585b55289/)
+- [LinkedIn](https://www.linkedin.com/in/maurice-monemou-585b55289/)
 - [GitHub](https://github.com/MauricePHMonemou)
 - [Formulaire de contact](https://portfolio-maurice.vercel.app/#contact)
