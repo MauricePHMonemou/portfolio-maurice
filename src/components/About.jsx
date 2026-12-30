@@ -120,8 +120,7 @@ export default function About() {
             <p className="leading-relaxed" style={{ color: '#e2e8f0', fontSize: 15 }}>
               Jusqu'en novembre 2026, je travaillais chez{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>EXCELSA</span>,{' '}
               où j'occupais la fonction de{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>Responsable IT / Développeur web.</span> <br />
-              Je suis aujourd'hui disponible à temps plein, à la recherche d'un emploi et ouvert aux missions en freelance. <br />
-              En parallèle, je prépare une licence en Ingénierie Réseau et Cloud Computing à la Faculté des Sciences de l'Université Hassan II de Casablanca, avec des cours le samedi et le dimanche. <br />
+              Je suis aujourd'hui à la recherche d'un emploi et disponible à temps plein. <br />
               Mon quotidien chez EXCELSA, c'était un peu l'art de jongler entre plusieurs mondes : le matin, je pouvais
               être en train de résoudre un incident réseau, et l'après-midi me retrouver à implémenter de nouvelles fonctionnalités, et vice versa. <br />
               Être à la fois <span style={{ color: '#f8fafc', fontWeight: 600 }}>Responsable IT</span> et{' '}

@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import useInView from '../hooks/useInView'
-import { GraduationCap } from 'lucide-react'
+import { Award, GraduationCap } from 'lucide-react'
 import formation from '../data/formation'
 
 export default function Formation() {
@@ -68,6 +68,12 @@ export default function Formation() {
                   {f.option && (
                     <p className="text-sm mt-0.5" style={{ color: '#94a3b8' }}>
                       {f.option}
+                    </p>
+                  )}
+                  {f.distinction && (
+                    <p className="flex items-start gap-1.5 text-sm font-medium mt-1.5" style={{ color: '#f59e0b' }}>
+                      <Award size={16} className="flex-shrink-0 mt-0.5" aria-hidden="true" />
+                      <span>{f.distinction}</span>
                     </p>
                   )}
                   <p className="text-sm mt-2" style={{ color: '#7a8ba8' }}>

@@ -413,7 +413,7 @@ export default async function generateCV() {
 
   doc.setFontSize(10)
   doc.setTextColor(...gray)
-  doc.text('Disponible à temps plein et pour des missions en freelance', mainX, yR)
+  doc.text('Disponible à temps plein', mainX, yR)
   yR += 3
 
   doc.setDrawColor(...blue)
@@ -493,7 +493,7 @@ export default async function generateCV() {
   )
   addFormation(
     'BTS Télécom',
-    'Option Informatique Industrielle',
+    'Option Informatique Industrielle, 2e au niveau national',
     'Institut de formation (ENPT) — Guinée',
     '10/2019 — 07/2022'
   )
