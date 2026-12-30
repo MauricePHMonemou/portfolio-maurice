@@ -493,7 +493,7 @@ export default async function generateCV() {
   )
   addFormation(
     'BTS Télécom',
-    'Option Informatique Industrielle, 2e au niveau national',
+    'Option Informatique Industrielle, mention Bien, 2e au niveau national',
     'Institut de formation (ENPT) — Guinée',
     '10/2019 — 07/2022'
   )

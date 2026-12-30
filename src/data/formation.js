@@ -19,7 +19,7 @@ const formation = [
   {
     id: 2,
     diplome: 'BTS Télécom',
-    option: 'Option Informatique Industrielle',
+    option: 'Option Informatique Industrielle, mention Bien',
     distinction: '2e au niveau national dans cette option, avec une bourse d\'études pour le Maroc',
     etablissement: 'Institut de formation (ENPT)',
     lieu: 'Guinée',
