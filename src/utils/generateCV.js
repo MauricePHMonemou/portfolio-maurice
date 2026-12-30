@@ -516,7 +516,7 @@ export default async function generateCV() {
   doc.setFont('helvetica', 'normal')
   doc.setTextColor(...gray)
   const intLines = doc.splitTextToSize(
-    "Scout Routier depuis 2009 | Collecte de fonds pour enfants migrants à Oujda (2023) | Membre de l'Union des Défenseurs de la Nature en Guinée | Passion pour la Science et la lecture | Activités associatives",
+    "Scout Routier depuis 2009 | Collecte de fonds pour enfants migrants à Oujda (2023) | Campagnes de reboisement en Guinée | Passion pour la Science et la lecture | Activités associatives",
     mainW
   )
   doc.text(intLines, mainX, yR)
