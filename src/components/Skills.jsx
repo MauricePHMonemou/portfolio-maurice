@@ -66,7 +66,7 @@ export default function Skills() {
             Stack technique<span style={{ color: '#60a5fa' }}>.</span>
           </h2>
           <p className="text-sm max-w-lg mx-auto" style={{ color: '#7a8ba8' }}>
-            Un profil polyvalent alliant développement web, gestion IT et informatique industrielle.
+            Du développement web, de la gestion IT et de l'informatique industrielle.
           </p>
         </motion.div>
 

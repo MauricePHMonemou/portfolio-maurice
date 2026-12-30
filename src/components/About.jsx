@@ -5,7 +5,7 @@ import { Briefcase, GraduationCap, Cpu, Code, Users, MapPin, ChevronDown, Chevro
 
 const stats = [
   { icon: Briefcase, value: '3+', label: "Ans d'expérience" },
-  { icon: Code, value: '5+', label: 'Projets livrés' },
+  { icon: Code, value: '5', label: 'Projets' },
   { icon: Cpu, value: '15+', label: 'Technologies' },
   { icon: Users, value: '3', label: 'Entreprises' },
 ]
@@ -28,7 +28,7 @@ export default function About() {
             className="text-xs font-semibold tracking-[3px] uppercase mb-4"
             style={{ color: '#94a3b8' }}
           >
-            À propos de Moi
+            À propos de moi
           </p>
           <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ color: '#f8fafc' }}>
             Qui suis-je<span style={{ color: '#60a5fa' }}> ?</span>
@@ -47,9 +47,9 @@ export default function About() {
             {/* Partie visible */}
             <p className="leading-relaxed" style={{ color: '#94a3b8', fontSize: 15 }}>
               Je suis Maurice MONEMOU, originaire de la République de Guinée, résidant actuellement à Casablanca.<br />
-              Je suis un jeune venu de loin, doté d'une force pour braver les épreuves et d'une curiosité insatiable. 
-              Je suis conscient de mes défauts et de mes imperfections, mais je m'appuie sur mes erreurs pour mieux me perfectionner.
-              Et ma devise le montre clairement:{' '}<span style={{ color: '#60a5fa', fontWeight: 800 }}>Travail • Constance • Amélioration</span>.<br />
+              Je suis un jeune venu de loin, qui n'a pas peur des épreuves et qui est très curieux. 
+              Je suis conscient de mes défauts et de mes imperfections, mais j'apprends de mes erreurs.
+              Ma devise le résume bien :{' '}<span style={{ color: '#60a5fa', fontWeight: 800 }}>Travail • Constance • Amélioration</span>.<br />
               Mon objectif est de consolider mes connaissances, d'aiguiser mon esprit pour mieux répondre aux défis technologiques de notre ère 
               et d'apporter ma pierre à l'édifice pour rendre le monde meilleur. C'est avec cette volonté d'apprendre 
               et de me surpasser que j'ai découvert le domaine des NTIC, dont je ne peux plus me passer.
@@ -83,12 +83,12 @@ export default function About() {
                     Mon parcours et mon histoire sont ceux d'un jeune enfant fasciné par la technologie,
                     et qui en a fait sa passion. Aujourd'hui, je suis professionnel de la tech, et je garde toujours les mêmes motivations 
                     pour l'apprentissage et l'amélioration continue de mes compétences. <br />
-                    Et peut-être qu'un jour, j'aurai l'occasion de vous raconter la suite de mon histoire !
+                    Et peut-être qu'un jour, j'aurai l'occasion de vous raconter la suite de mon histoire&nbsp;!
                   </p>
                   <p className="leading-relaxed" style={{ color: '#94a3b8', fontSize: 15 }}>
                     Alors voilà un peu qui je suis. C'est l'histoire d'un enfant devenu adulte 
                     aujourd'hui avec la même motivation d'apprendre, 
-                    et cette histoire suit son cours car je suis toujours en quête d'amélioration continue.
+                    et cette histoire continue, car j'ai encore beaucoup à apprendre.
                   </p>
                 </motion.div>
               )}
@@ -113,28 +113,27 @@ export default function About() {
               J'ai débuté mon parcours dans la maintenance informatique chez ApproTECH, 
               avant de poursuivre avec un BTS en Télécoms (Informatique Industrielle){' '}
               à l'École Nationale des Postes et Télécommunications de Kipé à Conakry/Guinée,{' '}
-              puis suivi par un DTS en Développement Digital (Full Stack) au Complexe de Formation dans les Métiers{' '}
+              puis un DTS en Développement Digital (Full Stack) au Complexe de Formation dans les Métiers{' '}
               des Nouvelles Technologies de l'Information, de l'Offshoring et de l'Électronique à Oujda/Maroc.
             </p>
 
             <p className="leading-relaxed" style={{ color: '#e2e8f0', fontSize: 15 }}>
-              Jusqu'en novembre 2026, je travaillais chez{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>EXCELSA</span>,{' '}
-              où j'occupais la fonction de{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>Responsable IT / Développeur web.</span> <br />
+              J'ai travaillé chez{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>EXCELSA</span>{' '}
+              jusqu'en novembre 2026, comme{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>Responsable IT / Développeur web.</span> <br />
               Je suis aujourd'hui à la recherche d'un emploi et disponible à temps plein. <br />
-              Mon quotidien chez EXCELSA, c'était un peu l'art de jongler entre plusieurs mondes : le matin, je pouvais
-              être en train de résoudre un incident réseau, et l'après-midi me retrouver à implémenter de nouvelles fonctionnalités, et vice versa. <br />
+              Mon quotidien chez EXCELSA était très varié : le matin, je pouvais régler une panne réseau,
+              et l'après-midi, développer une nouvelle fonctionnalité. <br />
               Être à la fois <span style={{ color: '#f8fafc', fontWeight: 600 }}>Responsable IT</span> et{' '}
               <span style={{ color: '#f8fafc', fontWeight: 600 }}>Développeur web</span>, et faire aussi de la{' '}
               <span style={{ color: '#f8fafc', fontWeight: 600 }}>Maintenance</span>,
-              n'est pas le fruit du hasard, c'est le reflet d'un parcours qui m'a exposé tant 
-              aux infrastructures systèmes qu'au code, à l'électronique et au réseau.
+              vient de mon parcours : j'ai touché aux systèmes, au code, à l'électronique et au réseau.
             </p>
 
             <p className="leading-relaxed" style={{ color: '#94a3b8', fontSize: 15 }}>
-              Le projet phare que j'y ai dirigé est{' '}
+              Mon principal projet là-bas était{' '}
               <span style={{ color: '#60a5fa', fontWeight: 600 }}>EXCELSA-RH</span>. <br /> C'est une plateforme
-              web sur mesure, conçue pour faciliter la gestion des ressources humaines de l'entreprise. <br /> J'ai conçu cette solution intégralement
-              en interne avec Laravel 12, PHP 8.2, Tailwind CSS, Alpine.js, MySQL et Docker.
+              web sur mesure, conçue pour faciliter la gestion des ressources humaines de l'entreprise. <br /> Je l'ai entièrement développée
+              avec Laravel 12, PHP 8.2, Tailwind CSS, Alpine.js, MySQL et Docker.
             </p>
 
             {/* Disponibilité */}

@@ -15,6 +15,8 @@ const EMAILJS_SERVICE = import.meta.env.VITE_EMAILJS_SERVICE
 const EMAILJS_TEMPLATE = import.meta.env.VITE_EMAILJS_TEMPLATE
 const EMAILJS_KEY = import.meta.env.VITE_EMAILJS_KEY
 
+const MESSAGE_MAX = 5000
+
 export default function Contact() {
   const [ref, isInView] = useInView({ threshold: 0.05 })
   const formRef = useRef(null)
@@ -79,7 +81,7 @@ export default function Contact() {
             Travaillons ensemble<span style={{ color: '#60a5fa' }}>.</span>
           </h2>
           <p className="text-sm max-w-md mx-auto" style={{ color: '#7a8ba8' }}>
-            Pour une question, une opportunité ou simplement envie d'échanger ? N'hésitez pas à me contacter.
+            Une question, une opportunité ou simplement envie d'échanger ? N'hésitez pas à me contacter.
           </p>
         </motion.div>
 
@@ -109,6 +111,7 @@ export default function Contact() {
                 name="from_name"
                 placeholder="Votre nom"
                 required
+                maxLength={100}
                 value={formData.from_name}
                 onChange={handleChange}
                 style={inputStyle}
@@ -120,6 +123,7 @@ export default function Contact() {
                 name="from_email"
                 placeholder="Votre email"
                 required
+                maxLength={254}
                 value={formData.from_email}
                 onChange={handleChange}
                 style={inputStyle}
@@ -150,6 +154,7 @@ export default function Contact() {
               name="message"
               placeholder="Votre message..."
               required
+              maxLength={MESSAGE_MAX}
               rows={5}
               value={formData.message}
               onChange={handleChange}
@@ -157,6 +162,11 @@ export default function Contact() {
               onFocus={(e) => e.target.style.borderColor = 'rgba(96,165,250,0.55)'}
               onBlur={(e) => e.target.style.borderColor = 'rgba(96,165,250,0.3)'}
             />
+            {formData.message.length >= MESSAGE_MAX * 0.9 && (
+              <p className="text-xs text-right" style={{ color: '#94a3b8' }}>
+                {formData.message.length} / {MESSAGE_MAX} caractères
+              </p>
+            )}
 
             <button
               type="submit"

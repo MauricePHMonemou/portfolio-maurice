@@ -169,7 +169,7 @@ function ProjectModal({ project, onClose }) {
               className="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium text-white"
               style={{ background: 'linear-gradient(135deg, #3b82f6, #2563eb)' }}
             >
-              <ExternalLink size={15} /> {project.demoLabel ?? 'Démo live'}
+              <ExternalLink size={15} /> {project.demoLabel ?? 'Voir en ligne'}
             </a>
           )}
           {!project.demo && project.demoOnRequest && (

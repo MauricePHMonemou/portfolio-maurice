@@ -378,7 +378,7 @@ export default async function generateCV() {
     "Sens de l'écoute",
     'Créatif',
     'Curieux',
-    'Social et Sociable',
+    'Sociable',
   ]
   softSkills.forEach((item) => { sideText(item, { bullet: true }) })
 
@@ -446,7 +446,7 @@ export default async function generateCV() {
     'ENCG Oujda — Service informatique',
     '02/2024 — 03/2024',
     [
-      "Conception et développement d'une application de réclamation de notes des étudiants",
+      "Conception et développement d'une application pour les réclamations de notes des étudiants",
     ]
   )
   addExperience(
@@ -454,7 +454,7 @@ export default async function generateCV() {
     'EST-BONIFACE — Guinée',
     '05/2019 — 07/2022',
     [
-      "Maintenance d'outils informatiques matériels et logiciels",
+      "Maintenance de matériel et de logiciels informatiques",
     ]
   )
 

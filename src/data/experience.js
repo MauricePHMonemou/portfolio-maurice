@@ -7,7 +7,7 @@ const experience = [
     periode: '10/2025 — 11/2026',
     missions: [
       'Pilotage du projet EXCELSA-RH (Laravel 12, PHP 8.2, Docker)',
-      'Conception et développement full-stack en autonomie',
+      'Conception et développement de toute l\'application, seul',
       'Gestion du système d\'information de l\'entreprise',
     ],
   },
@@ -19,7 +19,7 @@ const experience = [
     periode: '10/2024 — 03/2025',
     missions: [
       'Réception d\'appels pour la société belge Proximus',
-      'Gestion clientèle et résolution de problèmes techniques',
+      'Suivi des clients et résolution de problèmes techniques',
     ],
   },
   {
@@ -30,7 +30,7 @@ const experience = [
     periode: '02/2024 — 03/2024',
     missions: [
       'Conception d\'une application de réclamation de notes',
-      'Développement complet de la conception au déploiement',
+      'Développement et mise en ligne de l\'application',
     ],
   },
   {
@@ -40,7 +40,7 @@ const experience = [
     lieu: 'Guinée',
     periode: '05/2019 — 07/2022',
     missions: [
-      'Maintenance d\'outils informatiques matériels et logiciels',
+      'Maintenance de matériel et de logiciels informatiques',
     ],
   },
 ]

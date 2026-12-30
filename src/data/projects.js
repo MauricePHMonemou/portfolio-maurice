@@ -3,7 +3,7 @@ const projects = [
     id: 1,
     name: 'EXCELSA-RH',
     description: 'Une plateforme web sur mesure pour la gestion des ressources humaines.',
-    longDescription: 'Le projet EXCELSA-RH couvre la gestion complète des employés (comptes, profils, rôles hiérarchiques), les workflows RH (demandes, missions, évaluations avec cycle de validation), les notifications par e-mail et dans l\'application, ainsi que la sécurité (authentification, timeout de session, envoi sécurisé des identifiants). Conçu et développé intégralement en autonomie.',
+    longDescription: 'EXCELSA-RH permet de gérer les employés (comptes, profils, rôles hiérarchiques) et de suivre les demandes, les missions et les évaluations, avec un circuit de validation. Les utilisateurs reçoivent des notifications par e-mail et dans l\'application. Côté sécurité : authentification, déconnexion automatique et envoi sécurisé des identifiants. J\'ai conçu et développé ce projet seul.',
     tech: ['Laravel 12', 'PHP 8.2', 'Tailwind CSS', 'Alpine.js 3', 'MySQL', 'Docker', 'Blade', 'Vite 7'],
     category: 'full-stack',
     status: 'production',
@@ -22,11 +22,11 @@ const projects = [
     ],
     longDescription: [
       'Le projet MONEA MULTI SERVICES est une plateforme web complète pour un groupe implanté dans plusieurs villes de Guinée. Elle gère trois niveaux de responsables (National, par Ville et par Établissement), avec des droits d\'accès précis pour chaque rôle.',
-      'MONEA CLUB : C\'est l\'interface qui sert à enregistrer les ventes dans les boîtes de nuit et dans la cave en ligne, à travers la vitrine. S\'y ajoutent la gestion du catalogue et des prix par canal de vente, les transferts de stock entre villes, et un parcours d\'inscription pour devenir livreur.',
-      'MONEA Hôtellerie : C\'est la vitrine de gestion des hôtels et des chambres (galeries photos avec recadrage), avec des médias propres à chaque hôtel (vidéos et images en boucle, catalogue) et un parcours client guidé : ville → hôtel → page dédiée.',
+      'MONEA CLUB : ce module enregistre les ventes des boîtes de nuit et de la cave en ligne. Il gère aussi le catalogue, les prix par canal de vente, les transferts de stock entre villes et l\'inscription des livreurs.',
+      'MONEA Hôtellerie : ce module gère les hôtels et les chambres, avec les photos, les vidéos et le catalogue de chaque hôtel. Le client choisit une ville, puis un hôtel, et arrive sur sa page.',
       'Sécurité et qualité : architecture hexagonale (monolithe modulaire), authentification JWT avec renouvellement et double authentification (TOTP), chiffrement des données sensibles, interface en français et en anglais, thèmes clair et sombre. L\'application est testée avec Jest, Vitest et Playwright, sur une base de test isolée.',
       'MONEA SHOP (Boutique en ligne) est le prochain module prévu.',
-      'Conçu et développé intégralement en autonomie.',
+      'Je conçois et développe ce projet seul.',
     ],
     // tech : liste à plat pour la carte (les 4 premiers tags sont affichés, puis +N)
     tech: [
@@ -54,9 +54,9 @@ const projects = [
     description: 'Application web (PWA) de suivi d\'entraînement pour la salle de sport, utilisable hors connexion et installable sur le téléphone.',
     longDescription: [
       'J\'ai créé SAMI Tracker pour un besoin concret : suivre un programme de musculation de douze semaines sans carnet papier.',
-      'Chaque utilisateur compose son programme (séances, exercices, séries) et choisit comment mesurer chaque exercice : charge et répétitions, temps, distance ou poids du corps, par exemple. Sept unités sont disponibles.',
-      'Pendant la séance, un minuteur gère l\'effort et le repos. Il reste juste même si le téléphone se met en veille, et prévient de la fin par une vibration et un bip.',
-      'L\'historique se consulte par jour, par semaine ou par mois. Des courbes montrent la progression sur chaque exercice, et un rapport peut être imprimé ou téléchargé.',
+      'Chaque utilisateur compose son programme (séances, exercices, séries) et choisit comment mesurer chaque exercice : charge et répétitions, temps, distance ou poids du corps, par exemple. Il y a sept unités au choix.',
+      'Pendant la séance, un minuteur gère l\'effort et le repos. Il continue de compter même si le téléphone se met en veille. À la fin, le téléphone vibre et émet un bip.',
+      'On peut consulter l\'historique par jour, par semaine ou par mois. Des courbes montrent la progression sur chaque exercice, et un rapport peut être imprimé ou téléchargé.',
       'L\'application est en production et utilisée tous les jours. Je continue à l\'améliorer selon les retours des utilisateurs.',
     ],
     // highlights : points de conception affichés dans la modale
@@ -64,7 +64,7 @@ const projects = [
     highlights: [
       { name: 'Lisibilité', description: 'contrastes renforcés, boutons d\'au moins 44 px et textes d\'au moins 12 px.' },
       { name: 'Hors connexion', description: 'l\'application s\'ouvre sans réseau. Les données personnelles ne sont jamais mises en cache.' },
-      { name: 'Sécurité', description: 'inscription sur code d\'invitation, vérification des adresses e-mail, et chaque utilisateur n\'accède qu\'à ses propres données (Row Level Security).' },
+      { name: 'Sécurité', description: 'inscription avec un code d\'invitation, vérification des adresses e-mail, et chaque utilisateur n\'accède qu\'à ses propres données (Row Level Security).' },
       { name: 'Légèreté', description: 'graphiques en SVG et rapport imprimé par le navigateur, sans bibliothèque supplémentaire (103 Ko de JavaScript partagé).' },
     ],
     // tech : liste à plat pour la carte (les 4 premiers tags sont affichés, puis +N)
@@ -75,7 +75,7 @@ const projects = [
       { label: 'Styles', items: ['Tailwind CSS v4 (design system sur mesure, jetons @theme)'] },
       { label: 'Back-end', items: ['Supabase', 'PostgreSQL', 'Auth', 'Row Level Security'] },
       { label: 'Mobile', items: ['PWA installable', 'Manifeste et service worker écrits à la main', 'Mode hors-ligne'] },
-      { label: 'Hébergement', items: ['Vercel (CI/CD depuis GitHub)', 'Tâche planifiée de maintien en vie'] },
+      { label: 'Hébergement', items: ['Vercel (CI/CD depuis GitHub)'] },
     ],
     category: 'full-stack',
     status: 'production',
@@ -88,7 +88,7 @@ const projects = [
     id: 2,
     name: 'App Réclamation Notes',
     description: 'Application web de gestion des réclamations de notes des étudiants.',
-    longDescription: 'Conçue lors de mon stage à l\'ENCG d\'Oujda, cette application permet de faciliter et d\'automatiser le processus de réclamation des notes des étudiants. Projet complet de la conception au déploiement.',
+    longDescription: 'J\'ai créé cette application pendant mon stage à l\'ENCG d\'Oujda. Elle permet aux étudiants de faire leurs réclamations de notes plus facilement. Je l\'ai développée de la conception à la mise en ligne.',
     tech: ['PHP', 'MySQL', 'HTML/CSS', 'JavaScript'],
     category: 'full-stack',
     status: 'archive',
@@ -99,8 +99,8 @@ const projects = [
   {
     id: 3,
     name: 'Portfolio Personnel',
-    description: 'Une SPA (Single Page Application) React avec une animation constellation interactive et un thème Deep Space.',
-    longDescription: 'J\'ai développé ce portfolio pour mettre en valeur mes compétences académiques et professionnelles. Le projet est développé avec React 19, Vite, Tailwind CSS et Framer Motion. Animation constellation Canvas 2D interactive, design glassmorphism, formulaire EmailJS, déployé sur Vercel avec CI/CD automatique.',
+    description: 'Le site que vous consultez : une seule page en React, avec un fond animé en forme de constellation.',
+    longDescription: 'J\'ai créé ce site pour présenter mon parcours et mes projets. Il est fait avec React 19, Vite, Tailwind CSS et Framer Motion. Le formulaire passe par EmailJS et le site est hébergé sur Vercel.',
     tech: ['React 19', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Canvas 2D', 'EmailJS'],
     category: 'frontend',
     status: 'production',
