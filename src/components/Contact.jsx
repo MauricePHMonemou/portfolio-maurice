@@ -2,7 +2,7 @@ import { useState, useRef } from 'react'
 import { motion } from 'framer-motion'
 import useInView from '../hooks/useInView'
 import emailjs from '@emailjs/browser'
-import generateCV from '../utils/generateCV'
+import downloadCV from '../utils/downloadCV'
 import { Send, Github, Linkedin, Mail, Download, Phone } from 'lucide-react'
 
 const WhatsAppIcon = ({ size = 16, style }) => (
@@ -251,7 +251,7 @@ export default function Contact() {
 
             
             <button
-              onClick={generateCV}
+              onClick={downloadCV}
               className="flex items-center justify-center gap-2 w-full py-3 rounded-[10px] font-semibold text-sm transition-colors"
               style={{
                 border: '1px solid rgba(96,165,250,0.2)',

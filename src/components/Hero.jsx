@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import generateCV from '../utils/generateCV'
+import downloadCV from '../utils/downloadCV'
 
 export default function Hero() {
   return (
@@ -82,7 +82,7 @@ export default function Hero() {
           Voir mes projets
         </a>
         <button
-          onClick={generateCV}
+          onClick={downloadCV}
           aria-label="Télécharger mon CV au format PDF"
           className="px-7 py-3 rounded-[10px] font-semibold text-sm transition-colors"
           style={{
