@@ -14,7 +14,7 @@ const experience = [
   {
     id: 2,
     poste: 'Conseiller Clientèle',
-    entreprise: 'Ikanbi (compte Proximus)',
+    entreprise: 'Human Link Maroc, mission Ikanbi (compte Proximus)',
     lieu: 'Casablanca',
     periode: '10/2024 — 03/2025',
     missions: [

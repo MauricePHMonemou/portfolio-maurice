@@ -118,7 +118,7 @@ export default function About() {
             </p>
 
             <p className="leading-relaxed" style={{ color: '#e2e8f0', fontSize: 15 }}>
-              Jusqu'en novembre 2026, j'étais prestataire freelance chez{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>EXCELSA</span>{' '}
+              Jusqu'en novembre 2026, je travaillais chez{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>EXCELSA</span>,{' '}
               où j'occupais la fonction de{' '}<span style={{ color: '#60a5fa', fontWeight: 600 }}>Responsable IT / Développeur web.</span> <br />
               Je suis aujourd'hui disponible à temps plein, à la recherche d'un emploi et ouvert aux missions en freelance. <br />
               En parallèle, je prépare une licence en Ingénierie Réseau et Cloud Computing à la Faculté des Sciences de l'Université Hassan II de Casablanca, avec des cours le samedi et le dimanche. <br />

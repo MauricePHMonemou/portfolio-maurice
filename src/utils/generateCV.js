@@ -425,7 +425,7 @@ export default async function generateCV() {
   mainSection('Expériences Professionnelles et Stage')
 
   addExperience(
-    'Responsable IT / Développeur Web (Freelance)',
+    'Responsable IT / Développeur Web',
     'Société EXCELSA — Casablanca, Maroc',
     '10/2025 — 11/2026',
     [
@@ -435,7 +435,7 @@ export default async function generateCV() {
   )
   addExperience(
     'Conseiller Clientèle',
-    'Ikanbi (compte Proximus) — Casablanca, Maroc',
+    'Human Link Maroc, mission Ikanbi — Casablanca, Maroc',
     '10/2024 — 03/2025',
     [
       "Réception d'appels pour la société belge de télécommunications Proximus",
